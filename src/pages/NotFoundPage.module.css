@@ -1,0 +1,6 @@
+.wrap {
+  text-align: center;
+  padding: var(--space-6) var(--space-4);
+}
+.wrap h1 { font-size: 64px; margin: 0; color: var(--color-primary); }
+.link { color: var(--color-primary); }

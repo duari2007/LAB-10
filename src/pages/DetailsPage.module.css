@@ -1,0 +1,21 @@
+.detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  background: var(--color-surface);
+  padding: var(--space-5);
+  border-radius: var(--radius);
+}
+.image { border-radius: var(--radius); width: 100%; }
+.info { display: flex; flex-direction: column; gap: var(--space-2); }
+.back { align-self: flex-start; background: none; border: 1px solid var(--color-border); padding: var(--space-2); border-radius: var(--radius); }
+.category { color: var(--color-muted); }
+.price { font-size: 24px; font-weight: 700; }
+.stock { color: var(--color-success); }
+.out { color: var(--color-danger); }
+.button { background: var(--color-primary); color: #fff; border: none; padding: var(--space-3); border-radius: var(--radius); }
+.button:disabled { background: var(--color-muted); }
+
+@media (max-width: 768px) {
+  .detail { grid-template-columns: 1fr; }
+}

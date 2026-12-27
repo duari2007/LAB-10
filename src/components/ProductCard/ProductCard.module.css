@@ -1,0 +1,28 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+  transition: transform .15s;
+}
+.card:hover { transform: translateY(-2px); }
+.image { aspect-ratio: 4/3; object-fit: cover; width: 100%; }
+.body { padding: var(--space-3); display: flex; flex-direction: column; gap: var(--space-2); flex: 1; }
+.title { font-size: 15px; margin: 0; }
+.title a { color: var(--color-text); text-decoration: none; }
+.category { color: var(--color-muted); font-size: 13px; margin: 0; }
+.row { display: flex; justify-content: space-between; align-items: center; }
+.stock { color: var(--color-success); font-size: 12px; }
+.out { color: var(--color-danger); font-size: 12px; }
+.button {
+  margin-top: auto;
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  padding: var(--space-2);
+  border-radius: var(--radius);
+}
+.button:disabled { background: var(--color-muted); cursor: not-allowed; }
+.button:hover:not(:disabled) { background: var(--color-primary-hover); }
